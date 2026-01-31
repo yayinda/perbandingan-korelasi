@@ -91,8 +91,9 @@ if uploaded_file is not None:
             y_col = st.selectbox("Pilih komom Y:",selected_columns)
             st.set_option('deprecation.showPyplotGlobalUse', False)
             fig, ax = plt.subplots()
+            fig, ax = plt.subplots()
             sns.scatterplot(data=df, x=x_col, y=y_col)
-            st.pyplot(fig)
+            st.pyplot()
 
 # Opsi menampilakan perbandingan
         st.subheader("Ingin membandingkan hasil analisis korelasi antar metode?")
